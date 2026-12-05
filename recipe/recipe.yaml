@@ -9,7 +9,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/source/b/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/b/bpack/bpack-{{ version }}.tar.gz
   sha256: 547b5b0f751c2765a39bc4313b2721aa400755c48164b799a8f78623241e8cef
 
 build:
